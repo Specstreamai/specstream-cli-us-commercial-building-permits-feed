@@ -1,0 +1,51 @@
+permit_number,metro_label,state_name,country_name,type_label,work_type,status_label,value_display,issued_date,source_url
+COO1910314,Boston,,United States,Tenant Improvement,INTREN,Completed,$8.6M,,https://data.boston.gov/dataset/approved-building-permits
+,Nashville,,United States,Tenant Improvement,"Building Commercial, Tenant Finish Out",,$8.2M,,https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/Building_Permits_Issued_2/FeatureServer/0/query?where=Permit__%3D''&outFields=*&f=html
+BDE001,Miami,Florida,United States,New Construction,A/C CENTRAL|TOTAL RE WIRING APARTMENT|CLOTHES WASHERS|DRYERS|EXHAUST / BATHROOM ,Issued,$7.6M,,https://services1.arcgis.com/CvuPhqcTQpZPT9qY/arcgis/rest/services/Building_Permits_Since_2014/FeatureServer/0/query?where=PermitNumber%3D'BDE001'&outFields=*&f=html
+,Nashville,,United States,Tenant Improvement,"Building Commercial, Tenant Finish Out",,$7.6M,,https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/Building_Permits_Issued_2/FeatureServer/0/query?where=Permit__%3D''&outFields=*&f=html
+X01162461-I1-GC,New York City,New York,United States,Tenant Improvement,General Construction,Issued,$7.0M,,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=X01162461-I1-GC
+,Nashville,,United States,Tenant Improvement,"Building Commercial, Tenant Finish Out",,$6.8M,,https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/Building_Permits_Issued_2/FeatureServer/0/query?where=Permit__%3D''&outFields=*&f=html
+PL1915124,Mission Hill,,United States,Plumbing,PLUMBING,Issued,$6.7M,,https://data.boston.gov/dataset/approved-building-permits
+BDP001,Miami,Florida,United States,New Construction,ALL TYPES OF AIR CONDITIONER DRAINS|AREA DRAIN INLET |ROUGHING FIXTURE: MISCELLA,Issued,$6.3M,,https://services1.arcgis.com/CvuPhqcTQpZPT9qY/arcgis/rest/services/Building_Permits_Since_2014/FeatureServer/0/query?where=PermitNumber%3D'BDP001'&outFields=*&f=html
+ERT1753876,South Boston,,United States,New Construction,ERECT,Issued,$5.7M,,https://data.boston.gov/dataset/approved-building-permits
+M01144549-I1-GC,New York City,New York,United States,Renovation and Alteration,General Construction,Signed off,$4.5M,,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=M01144549-I1-GC
+M01270545-S7-GC,New York City,New York,United States,General Construction,General Construction,Issued,$3.5M,,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=M01270545-S7-GC
+,Nashville,,United States,Tenant Improvement,"Building Commercial, Tenant Finish Out",,$3.1M,,https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/Building_Permits_Issued_2/FeatureServer/0/query?where=Permit__%3D''&outFields=*&f=html
+B00782737-I1-GC,New York City,New York,United States,Roofing,General Construction,Issued,$2.9M,,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=B00782737-I1-GC
+P26-01991,Norfolk,Virginia,United States,Plumbing,New,Issued,$2.9M,,https://data.norfolk.gov/resource/fahm-yuh4.json?permit_number=P26-01991
+B00782739-I1-GC,New York City,New York,United States,Roofing,General Construction,Issued,$2.9M,,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=B00782739-I1-GC
+B00784184-I1-GC,New York City,New York,United States,Roofing,General Construction,Issued,$2.9M,,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=B00784184-I1-GC
+M01473613-I1-GC,New York City,New York,United States,General Construction,General Construction,Issued,$2.6M,,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=M01473613-I1-GC
+,Nashville,,United States,Tenant Improvement,"Building Commercial, Tenant Finish Out",,$2.5M,,https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/Building_Permits_Issued_2/FeatureServer/0/query?where=Permit__%3D''&outFields=*&f=html
+BDF001,Miami,Florida,United States,Fire Protection and Alarm,FIRE PUMP|HOSE VALVE/OUTLET|JOCKEY PUMP|NEW FIRE SPRINKLER SYSTEM|STANDPIPE,Issued,$2.4M,,https://services1.arcgis.com/CvuPhqcTQpZPT9qY/arcgis/rest/services/Building_Permits_Since_2014/FeatureServer/0/query?where=PermitNumber%3D'BDF001'&outFields=*&f=html
+COM-NEW-26-00138,Louisville,,United States,Commercial and Industrial,Commercial New,Issued,$2.3M,,https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/active_construction_permits/FeatureServer/0/query?where=PERMIT_NUMBER%3D'COM-NEW-26-00138'&outFields=*&f=html
+2026-COMMCON-0000457,Denver,Colorado,United States,Tenant Improvement,Alteration/Tenant Finish,,$2.2M,,https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_DEV_COMMERCIALCONSTPERMIT_P/FeatureServer/317/query?where=PERMIT_NUM%3D'2026-COMMCON-0000457'&outFields=*&f=html
+,Nashville,,United States,Tenant Improvement,"Building Commercial, Tenant Finish Out",,$2.2M,,https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/Building_Permits_Issued_2/FeatureServer/0/query?where=Permit__%3D''&outFields=*&f=html
+Q00497139-I1-GC,New York City,New York,United States,General Construction,General Construction,Issued,$2.1M,,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=Q00497139-I1-GC
+M01463125-I1-MS,New York City,New York,United States,Mechanical and HVAC,Mechanical Systems,Issued,$2.1M,,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=M01463125-I1-MS
+M01469195-I1-GC,New York City,New York,United States,Tenant Improvement,General Construction,Issued,$2.1M,,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=M01469195-I1-GC
+B01303094-I1-PL,New York City,New York,United States,Plumbing,Plumbing,Issued,$2.0M,,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=B01303094-I1-PL
+B01372268-I1-GC,New York City,New York,United States,Commercial and Industrial,General Construction,Issued,$2.0M,,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=B01372268-I1-GC
+101088688,Chicago,Illinois,United States,New Construction,"PERMIT, NEW CONSTRUCTION",Issued,$2.0M,,https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101088688
+NEWC2623610,Columbus,Ohio,United States,Commercial and Industrial,New Structure,Issued,$2.0M,,https://ca.columbus.gov/permits/urlrouting.ashx?type=1000&Module=Building&capID1=26CAP&capID2=00000&capID3=00PTO&AgencyCode=COLUMBUS
+PMT26-16941,Mesa,Arizona,United States,Electrical,Commercial/Industrial Projects,Issued,$1.9M,,https://citydata.mesaaz.gov/resource/dzpk-hxfb.json?permit_number=PMT26-16941
+B00537736-S5-EA,New York City,New York,United States,Site and Foundation,Earth Work,Issued,$1.7M,,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=B00537736-S5-EA
+X01291003-I1-GC,New York City,New York,United States,Renovation and Alteration,General Construction,Issued,$1.4M,,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=X01291003-I1-GC
+M01466277-I1-GC,New York City,New York,United States,Tenant Improvement,General Construction,Issued,$1.3M,,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=M01466277-I1-GC
+B01196648-I1-GC,New York City,New York,United States,General Construction,General Construction,Issued,$1.3M,,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=B01196648-I1-GC
+X00604723-I1-PL,New York City,New York,United States,Plumbing,Plumbing,Issued,$1.2M,,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=X00604723-I1-PL
+25-37680-RNVS,New Orleans,Louisiana,United States,Renovation and Alteration,Renovation (Structural),Issued,$1.2M,,https://data.nola.gov/resource/rcm3-fn58.json?numstring=25-37680-RNVS
+COO1841261,Roxbury,,United States,Tenant Improvement,INTEXT,Completed,$1.2M,,https://data.boston.gov/dataset/approved-building-permits
+,Los Angeles,California,United States,Roofing,Apartment,Issued,$1.1M,,https://data.lacity.org/resource/pi9x-tg5x.json?permit_nbr=
+FALRM2639072,Columbus,Ohio,United States,Fire Protection and Alarm,Fire Alarm,Issued,$1.1M,,https://ca.columbus.gov/permits/urlrouting.ashx?type=1000&Module=Building&capID1=26CAP&capID2=00000&capID3=017U5&AgencyCode=COLUMBUS
+FALRM2639089,Columbus,Ohio,United States,Fire Protection and Alarm,Fire Alarm,Issued,$1.1M,,https://ca.columbus.gov/permits/urlrouting.ashx?type=1000&Module=Building&capID1=26CAP&capID2=00000&capID3=017UQ&AgencyCode=COLUMBUS
+Q00499601-I1-GC,New York City,New York,United States,Commercial and Industrial,General Construction,Issued,$1.1M,,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=Q00499601-I1-GC
+M01320810-I1-GC,New York City,New York,United States,General Construction,General Construction,Issued,$1.1M,,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=M01320810-I1-GC
+,Los Angeles,California,United States,Signage,Onsite,Issued,$1.0M,,https://data.lacity.org/resource/pi9x-tg5x.json?permit_nbr=
+,Los Angeles,California,United States,Commercial and Industrial,Commercial,Issued,$1.0M,,https://data.lacity.org/resource/pi9x-tg5x.json?permit_nbr=
+E1914549,West Roxbury,,United States,Electrical,ELECTRICAL,Issued,$1.0M,,https://data.boston.gov/dataset/approved-building-permits
+M01417361-S2-PL,New York City,New York,United States,Plumbing,Plumbing,Issued,$948K,,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=M01417361-S2-PL
+FALRM2639069,Columbus,Ohio,United States,Fire Protection and Alarm,Fire Alarm,Issued,$929K,,https://ca.columbus.gov/permits/urlrouting.ashx?type=1000&Module=Building&capID1=26CAP&capID2=00000&capID3=017U0&AgencyCode=COLUMBUS
+101085537,Chicago,Illinois,United States,Tenant Improvement,"PERMIT, RENOVATION/ALTERATION",Issued,$914K,,https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101085537
+101089218,Chicago,Illinois,United States,Tenant Improvement,"PERMIT, RENOVATION/ALTERATION",Issued,$811K,,https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101089218
+,San Francisco,California,United States,Plumbing,otc alterations permit,Issued,$800K,,https://data.sfgov.org/resource/i98e-djp9.json?permit_number=
